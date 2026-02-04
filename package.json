@@ -1,0 +1,10 @@
+{
+  "name": "token-doctor",
+  "version": "1.0.0",
+  "description": "Cost optimization: reduce API costs by 40-60%. Analyzes context, recommends trimming, configures prompt caching.",
+  "main": "SKILL.md",
+  "scripts": {},
+  "keywords": ["token", "optimization", "cost", "efficiency", "context"],
+  "author": "Kai-Learner",
+  "license": "MIT"
+}
