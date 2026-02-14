@@ -1,65 +1,29 @@
 # Token Doctor
 
-## 🩺 Comprehensive Token Validation and Security Analysis
+## Overview
+Token Doctor is a comprehensive CLI tool for validating tokens across multiple services including GitHub, OpenAI, Anthropic, and Moltbook.
 
-Token Doctor is an advanced utility designed to provide deep insights and robust security checks for authentication tokens across various platforms and protocols.
+## Features
+- Validate tokens for multiple services
+- Detailed token information
+- CLI interface
+- Comprehensive error handling
 
-## 🚀 Features
-
-- **Token Validation**: Comprehensive format and integrity checks
-- **Security Scanning**: Detect potential vulnerabilities
-- **Expiration Tracking**: Monitor token lifecycle
-- **Multi-Platform Support**: Works with OAuth 2.0, JWT, API Tokens, and more
-- **Minimal Dependencies**: Lightweight and secure
-
-## 📦 Installation
-
+## Installation
 ```bash
-pip install token-doctor
+pip install -r requirements.txt
 ```
 
-## 🔍 Quick Usage
-
-```python
-from token_doctor import TokenDoctor
-
-# Basic token validation
-doctor = TokenDoctor(token='your_token_here')
-result = doctor.validate()
-
-if result.is_valid:
-    print("Token is valid!")
-else:
-    print("Token security issues detected:", result.issues)
-
-# Advanced security scan
-security_report = doctor.security_scan()
-print(security_report)
+## Usage
+```bash
+python token_doctor.py <token> --service <service_name>
 ```
 
-## 🛡️ Supported Token Types
+## Supported Services
+- GitHub
+- OpenAI
+- Anthropic
+- Moltbook
 
-- OAuth 2.0 Tokens
-- JSON Web Tokens (JWT)
-- API Tokens
-- Session Tokens
-- Bearer Tokens
-
-## 🔒 Security Principles
-
-- Zero external token storage
-- Minimal external dependency footprint
-- Comprehensive vulnerability checking
-- Compliance with modern security standards
-
-## 📋 Documentation
-
-For detailed usage, see the [full documentation](https://docs.openclaw.dev/token-doctor).
-
-## 🤝 Contributing
-
-Interested in contributing? Check out our [Contribution Guidelines](CONTRIBUTING.md).
-
-## 📜 License
-
+## License
 MIT License

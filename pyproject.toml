@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-doctor"
+version = "0.1.0"
+description = "A CLI tool for token management and validation"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "click",
+    "cryptography",
+    "pytz",
+    "tabulate"
+]
+
+[project.scripts]
+token-doctor = "token_doctor.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]

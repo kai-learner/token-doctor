@@ -1,10 +1,4 @@
-"""
-Token Doctor: Comprehensive token validation and security analysis utility.
-"""
+# Token Doctor Package
+# Version 0.1.0
 
 __version__ = "0.1.0"
-
-from .core import TokenDoctor
-from .cli import main
-
-__all__ = ['TokenDoctor', 'main']
